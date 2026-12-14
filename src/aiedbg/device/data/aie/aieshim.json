@@ -1,0 +1,1794 @@
+{
+ "file": "generated from aie-rt params header",
+ "total_registers": 444,
+ "modules": [
+  {
+   "module_name": "aie_noc_module",
+   "register_count": 201,
+   "registers": [
+    {
+     "register_name": "lock0relnv",
+     "register_address": "0x00014000"
+    },
+    {
+     "register_name": "lock0relv0",
+     "register_address": "0x00014020"
+    },
+    {
+     "register_name": "lock0relv1",
+     "register_address": "0x00014030"
+    },
+    {
+     "register_name": "lock0acqnv",
+     "register_address": "0x00014040"
+    },
+    {
+     "register_name": "lock0acqv0",
+     "register_address": "0x00014060"
+    },
+    {
+     "register_name": "lock0acqv1",
+     "register_address": "0x00014070"
+    },
+    {
+     "register_name": "lock1relnv",
+     "register_address": "0x00014080"
+    },
+    {
+     "register_name": "lock1relv0",
+     "register_address": "0x000140A0"
+    },
+    {
+     "register_name": "lock1relv1",
+     "register_address": "0x000140B0"
+    },
+    {
+     "register_name": "lock1acqnv",
+     "register_address": "0x000140C0"
+    },
+    {
+     "register_name": "lock1acqv0",
+     "register_address": "0x000140E0"
+    },
+    {
+     "register_name": "lock1acqv1",
+     "register_address": "0x000140F0"
+    },
+    {
+     "register_name": "lock2relnv",
+     "register_address": "0x00014100"
+    },
+    {
+     "register_name": "lock2relv0",
+     "register_address": "0x00014120"
+    },
+    {
+     "register_name": "lock2relv1",
+     "register_address": "0x00014130"
+    },
+    {
+     "register_name": "lock2acqnv",
+     "register_address": "0x00014140"
+    },
+    {
+     "register_name": "lock2acqv0",
+     "register_address": "0x00014160"
+    },
+    {
+     "register_name": "lock2acqv1",
+     "register_address": "0x00014170"
+    },
+    {
+     "register_name": "lock3relnv",
+     "register_address": "0x00014180"
+    },
+    {
+     "register_name": "lock3relv0",
+     "register_address": "0x000141A0"
+    },
+    {
+     "register_name": "lock3relv1",
+     "register_address": "0x000141B0"
+    },
+    {
+     "register_name": "lock3acqnv",
+     "register_address": "0x000141C0"
+    },
+    {
+     "register_name": "lock3acqv0",
+     "register_address": "0x000141E0"
+    },
+    {
+     "register_name": "lock3acqv1",
+     "register_address": "0x000141F0"
+    },
+    {
+     "register_name": "lock4relnv",
+     "register_address": "0x00014200"
+    },
+    {
+     "register_name": "lock4relv0",
+     "register_address": "0x00014220"
+    },
+    {
+     "register_name": "lock4relv1",
+     "register_address": "0x00014230"
+    },
+    {
+     "register_name": "lock4acqnv",
+     "register_address": "0x00014240"
+    },
+    {
+     "register_name": "lock4acqv0",
+     "register_address": "0x00014260"
+    },
+    {
+     "register_name": "lock4acqv1",
+     "register_address": "0x00014270"
+    },
+    {
+     "register_name": "lock5relnv",
+     "register_address": "0x00014280"
+    },
+    {
+     "register_name": "lock5relv0",
+     "register_address": "0x000142A0"
+    },
+    {
+     "register_name": "lock5relv1",
+     "register_address": "0x000142B0"
+    },
+    {
+     "register_name": "lock5acqnv",
+     "register_address": "0x000142C0"
+    },
+    {
+     "register_name": "lock5acqv0",
+     "register_address": "0x000142E0"
+    },
+    {
+     "register_name": "lock5acqv1",
+     "register_address": "0x000142F0"
+    },
+    {
+     "register_name": "lock6relnv",
+     "register_address": "0x00014300"
+    },
+    {
+     "register_name": "lock6relv0",
+     "register_address": "0x00014320"
+    },
+    {
+     "register_name": "lock6relv1",
+     "register_address": "0x00014330"
+    },
+    {
+     "register_name": "lock6acqnv",
+     "register_address": "0x00014340"
+    },
+    {
+     "register_name": "lock6acqv0",
+     "register_address": "0x00014360"
+    },
+    {
+     "register_name": "lock6acqv1",
+     "register_address": "0x00014370"
+    },
+    {
+     "register_name": "lock7relnv",
+     "register_address": "0x00014380"
+    },
+    {
+     "register_name": "lock7relv0",
+     "register_address": "0x000143A0"
+    },
+    {
+     "register_name": "lock7relv1",
+     "register_address": "0x000143B0"
+    },
+    {
+     "register_name": "lock7acqnv",
+     "register_address": "0x000143C0"
+    },
+    {
+     "register_name": "lock7acqv0",
+     "register_address": "0x000143E0"
+    },
+    {
+     "register_name": "lock7acqv1",
+     "register_address": "0x000143F0"
+    },
+    {
+     "register_name": "lock8relnv",
+     "register_address": "0x00014400"
+    },
+    {
+     "register_name": "lock8relv0",
+     "register_address": "0x00014420"
+    },
+    {
+     "register_name": "lock8relv1",
+     "register_address": "0x00014430"
+    },
+    {
+     "register_name": "lock8acqnv",
+     "register_address": "0x00014440"
+    },
+    {
+     "register_name": "lock8acqv0",
+     "register_address": "0x00014460"
+    },
+    {
+     "register_name": "lock8acqv1",
+     "register_address": "0x00014470"
+    },
+    {
+     "register_name": "lock9relnv",
+     "register_address": "0x00014480"
+    },
+    {
+     "register_name": "lock9relv0",
+     "register_address": "0x000144A0"
+    },
+    {
+     "register_name": "lock9relv1",
+     "register_address": "0x000144B0"
+    },
+    {
+     "register_name": "lock9acqnv",
+     "register_address": "0x000144C0"
+    },
+    {
+     "register_name": "lock9acqv0",
+     "register_address": "0x000144E0"
+    },
+    {
+     "register_name": "lock9acqv1",
+     "register_address": "0x000144F0"
+    },
+    {
+     "register_name": "lock10relnv",
+     "register_address": "0x00014500"
+    },
+    {
+     "register_name": "lock10relv0",
+     "register_address": "0x00014520"
+    },
+    {
+     "register_name": "lock10relv1",
+     "register_address": "0x00014530"
+    },
+    {
+     "register_name": "lock10acqnv",
+     "register_address": "0x00014540"
+    },
+    {
+     "register_name": "lock10acqv0",
+     "register_address": "0x00014560"
+    },
+    {
+     "register_name": "lock10acqv1",
+     "register_address": "0x00014570"
+    },
+    {
+     "register_name": "lock11relnv",
+     "register_address": "0x00014580"
+    },
+    {
+     "register_name": "lock11relv0",
+     "register_address": "0x000145A0"
+    },
+    {
+     "register_name": "lock11relv1",
+     "register_address": "0x000145B0"
+    },
+    {
+     "register_name": "lock11acqnv",
+     "register_address": "0x000145C0"
+    },
+    {
+     "register_name": "lock11acqv0",
+     "register_address": "0x000145E0"
+    },
+    {
+     "register_name": "lock11acqv1",
+     "register_address": "0x000145F0"
+    },
+    {
+     "register_name": "lock12relnv",
+     "register_address": "0x00014600"
+    },
+    {
+     "register_name": "lock12relv0",
+     "register_address": "0x00014620"
+    },
+    {
+     "register_name": "lock12relv1",
+     "register_address": "0x00014630"
+    },
+    {
+     "register_name": "lock12acqnv",
+     "register_address": "0x00014640"
+    },
+    {
+     "register_name": "lock12acqv0",
+     "register_address": "0x00014660"
+    },
+    {
+     "register_name": "lock12acqv1",
+     "register_address": "0x00014670"
+    },
+    {
+     "register_name": "lock13relnv",
+     "register_address": "0x00014680"
+    },
+    {
+     "register_name": "lock13relv0",
+     "register_address": "0x000146A0"
+    },
+    {
+     "register_name": "lock13relv1",
+     "register_address": "0x000146B0"
+    },
+    {
+     "register_name": "lock13acqnv",
+     "register_address": "0x000146C0"
+    },
+    {
+     "register_name": "lock13acqv0",
+     "register_address": "0x000146E0"
+    },
+    {
+     "register_name": "lock13acqv1",
+     "register_address": "0x000146F0"
+    },
+    {
+     "register_name": "lock14relnv",
+     "register_address": "0x00014700"
+    },
+    {
+     "register_name": "lock14relv0",
+     "register_address": "0x00014720"
+    },
+    {
+     "register_name": "lock14relv1",
+     "register_address": "0x00014730"
+    },
+    {
+     "register_name": "lock14acqnv",
+     "register_address": "0x00014740"
+    },
+    {
+     "register_name": "lock14acqv0",
+     "register_address": "0x00014760"
+    },
+    {
+     "register_name": "lock14acqv1",
+     "register_address": "0x00014770"
+    },
+    {
+     "register_name": "lock15relnv",
+     "register_address": "0x00014780"
+    },
+    {
+     "register_name": "lock15relv0",
+     "register_address": "0x000147A0"
+    },
+    {
+     "register_name": "lock15relv1",
+     "register_address": "0x000147B0"
+    },
+    {
+     "register_name": "lock15acqnv",
+     "register_address": "0x000147C0"
+    },
+    {
+     "register_name": "lock15acqv0",
+     "register_address": "0x000147E0"
+    },
+    {
+     "register_name": "lock15acqv1",
+     "register_address": "0x000147F0"
+    },
+    {
+     "register_name": "alllockstaval",
+     "register_address": "0x00014F00"
+    },
+    {
+     "register_name": "lockevtvalctrl0",
+     "register_address": "0x00014F20"
+    },
+    {
+     "register_name": "lockevtvalctrl1",
+     "register_address": "0x00014F24"
+    },
+    {
+     "register_name": "intcon2ndlevmsk",
+     "register_address": "0x00015000"
+    },
+    {
+     "register_name": "intcon2ndlevena",
+     "register_address": "0x00015004"
+    },
+    {
+     "register_name": "intcon2ndlevdis",
+     "register_address": "0x00015008"
+    },
+    {
+     "register_name": "intcon2ndlevsta",
+     "register_address": "0x0001500C"
+    },
+    {
+     "register_name": "intcon2ndlevint",
+     "register_address": "0x00015010"
+    },
+    {
+     "register_name": "dmabd0addlow",
+     "register_address": "0x0001D000"
+    },
+    {
+     "register_name": "dmabd0buflen",
+     "register_address": "0x0001D004"
+    },
+    {
+     "register_name": "dmabd0ctrl",
+     "register_address": "0x0001D008"
+    },
+    {
+     "register_name": "dmabd0axicfg",
+     "register_address": "0x0001D00C"
+    },
+    {
+     "register_name": "dmabd0pkt",
+     "register_address": "0x0001D010"
+    },
+    {
+     "register_name": "dmabd1addlow",
+     "register_address": "0x0001D014"
+    },
+    {
+     "register_name": "dmabd1buflen",
+     "register_address": "0x0001D018"
+    },
+    {
+     "register_name": "dmabd1bufctrl",
+     "register_address": "0x0001D01C"
+    },
+    {
+     "register_name": "dmabd1axicfg",
+     "register_address": "0x0001D020"
+    },
+    {
+     "register_name": "dmabd1pkt",
+     "register_address": "0x0001D024"
+    },
+    {
+     "register_name": "dmabd2addlow",
+     "register_address": "0x0001D028"
+    },
+    {
+     "register_name": "dmabd2buflen",
+     "register_address": "0x0001D02C"
+    },
+    {
+     "register_name": "dmabd2bufctrl",
+     "register_address": "0x0001D030"
+    },
+    {
+     "register_name": "dmabd2axicfg",
+     "register_address": "0x0001D034"
+    },
+    {
+     "register_name": "dmabd2pkt",
+     "register_address": "0x0001D038"
+    },
+    {
+     "register_name": "dmabd3addlow",
+     "register_address": "0x0001D03C"
+    },
+    {
+     "register_name": "dmabd3buflen",
+     "register_address": "0x0001D040"
+    },
+    {
+     "register_name": "dmabd3bufctrl",
+     "register_address": "0x0001D044"
+    },
+    {
+     "register_name": "dmabd3axicfg",
+     "register_address": "0x0001D048"
+    },
+    {
+     "register_name": "dmabd3pkt",
+     "register_address": "0x0001D04C"
+    },
+    {
+     "register_name": "dmabd4addlow",
+     "register_address": "0x0001D050"
+    },
+    {
+     "register_name": "dmabd4buflen",
+     "register_address": "0x0001D054"
+    },
+    {
+     "register_name": "dmabd4bufctrl",
+     "register_address": "0x0001D058"
+    },
+    {
+     "register_name": "dmabd4axicfg",
+     "register_address": "0x0001D05C"
+    },
+    {
+     "register_name": "dmabd4pkt",
+     "register_address": "0x0001D060"
+    },
+    {
+     "register_name": "dmabd5addlow",
+     "register_address": "0x0001D064"
+    },
+    {
+     "register_name": "dmabd5buflen",
+     "register_address": "0x0001D068"
+    },
+    {
+     "register_name": "dmabd5bufctrl",
+     "register_address": "0x0001D06C"
+    },
+    {
+     "register_name": "dmabd5axicfg",
+     "register_address": "0x0001D070"
+    },
+    {
+     "register_name": "dmabd5pkt",
+     "register_address": "0x0001D074"
+    },
+    {
+     "register_name": "dmabd6addlow",
+     "register_address": "0x0001D078"
+    },
+    {
+     "register_name": "dmabd6buflen",
+     "register_address": "0x0001D07C"
+    },
+    {
+     "register_name": "dmabd6bufctrl",
+     "register_address": "0x0001D080"
+    },
+    {
+     "register_name": "dmabd6axicfg",
+     "register_address": "0x0001D084"
+    },
+    {
+     "register_name": "dmabd6pkt",
+     "register_address": "0x0001D088"
+    },
+    {
+     "register_name": "dmabd7addlow",
+     "register_address": "0x0001D08C"
+    },
+    {
+     "register_name": "dmabd7buflen",
+     "register_address": "0x0001D090"
+    },
+    {
+     "register_name": "dmabd7bufctrl",
+     "register_address": "0x0001D094"
+    },
+    {
+     "register_name": "dmabd7axicfg",
+     "register_address": "0x0001D098"
+    },
+    {
+     "register_name": "dmabd7pkt",
+     "register_address": "0x0001D09C"
+    },
+    {
+     "register_name": "dmabd8addlow",
+     "register_address": "0x0001D0A0"
+    },
+    {
+     "register_name": "dmabd8buflen",
+     "register_address": "0x0001D0A4"
+    },
+    {
+     "register_name": "dmabd8bufctrl",
+     "register_address": "0x0001D0A8"
+    },
+    {
+     "register_name": "dmabd8axicfg",
+     "register_address": "0x0001D0AC"
+    },
+    {
+     "register_name": "dmabd8pkt",
+     "register_address": "0x0001D0B0"
+    },
+    {
+     "register_name": "dmabd9addlow",
+     "register_address": "0x0001D0B4"
+    },
+    {
+     "register_name": "dmabd9buflen",
+     "register_address": "0x0001D0B8"
+    },
+    {
+     "register_name": "dmabd9bufctrl",
+     "register_address": "0x0001D0BC"
+    },
+    {
+     "register_name": "dmabd9axicfg",
+     "register_address": "0x0001D0C0"
+    },
+    {
+     "register_name": "dmabd9pkt",
+     "register_address": "0x0001D0C4"
+    },
+    {
+     "register_name": "dmabd10addlow",
+     "register_address": "0x0001D0C8"
+    },
+    {
+     "register_name": "dmabd10buflen",
+     "register_address": "0x0001D0CC"
+    },
+    {
+     "register_name": "dmabd10bufctrl",
+     "register_address": "0x0001D0D0"
+    },
+    {
+     "register_name": "dmabd10axicfg",
+     "register_address": "0x0001D0D4"
+    },
+    {
+     "register_name": "dmabd10pkt",
+     "register_address": "0x0001D0D8"
+    },
+    {
+     "register_name": "dmabd11addlow",
+     "register_address": "0x0001D0DC"
+    },
+    {
+     "register_name": "dmabd11buflen",
+     "register_address": "0x0001D0E0"
+    },
+    {
+     "register_name": "dmabd11bufctrl",
+     "register_address": "0x0001D0E4"
+    },
+    {
+     "register_name": "dmabd11axicfg",
+     "register_address": "0x0001D0E8"
+    },
+    {
+     "register_name": "dmabd11pkt",
+     "register_address": "0x0001D0EC"
+    },
+    {
+     "register_name": "dmabd12addlow",
+     "register_address": "0x0001D0F0"
+    },
+    {
+     "register_name": "dmabd12buflen",
+     "register_address": "0x0001D0F4"
+    },
+    {
+     "register_name": "dmabd12bufctrl",
+     "register_address": "0x0001D0F8"
+    },
+    {
+     "register_name": "dmabd12axicfg",
+     "register_address": "0x0001D0FC"
+    },
+    {
+     "register_name": "dmabd12pkt",
+     "register_address": "0x0001D100"
+    },
+    {
+     "register_name": "dmabd13addlow",
+     "register_address": "0x0001D104"
+    },
+    {
+     "register_name": "dmabd13buflen",
+     "register_address": "0x0001D108"
+    },
+    {
+     "register_name": "dmabd13bufctrl",
+     "register_address": "0x0001D10C"
+    },
+    {
+     "register_name": "dmabd13axicfg",
+     "register_address": "0x0001D110"
+    },
+    {
+     "register_name": "dmabd13pkt",
+     "register_address": "0x0001D114"
+    },
+    {
+     "register_name": "dmabd14addlow",
+     "register_address": "0x0001D118"
+    },
+    {
+     "register_name": "dmabd14buflen",
+     "register_address": "0x0001D11C"
+    },
+    {
+     "register_name": "dmabd14bufctrl",
+     "register_address": "0x0001D120"
+    },
+    {
+     "register_name": "dmabd14axicfg",
+     "register_address": "0x0001D124"
+    },
+    {
+     "register_name": "dmabd14pkt",
+     "register_address": "0x0001D128"
+    },
+    {
+     "register_name": "dmabd15addlow",
+     "register_address": "0x0001D12C"
+    },
+    {
+     "register_name": "dmabd15buflen",
+     "register_address": "0x0001D130"
+    },
+    {
+     "register_name": "dmabd15bufctrl",
+     "register_address": "0x0001D134"
+    },
+    {
+     "register_name": "dmabd15axicfg",
+     "register_address": "0x0001D138"
+    },
+    {
+     "register_name": "dmabd15pkt",
+     "register_address": "0x0001D13C"
+    },
+    {
+     "register_name": "dmas2mm0ctr",
+     "register_address": "0x0001D140"
+    },
+    {
+     "register_name": "dmas2mm0staque",
+     "register_address": "0x0001D144"
+    },
+    {
+     "register_name": "dmas2mm1ctr",
+     "register_address": "0x0001D148"
+    },
+    {
+     "register_name": "dmas2mm1stabdque",
+     "register_address": "0x0001D14C"
+    },
+    {
+     "register_name": "dmamm2s0ctr",
+     "register_address": "0x0001D150"
+    },
+    {
+     "register_name": "dmamm2s0stabdque",
+     "register_address": "0x0001D154"
+    },
+    {
+     "register_name": "dmamm2s1ctr",
+     "register_address": "0x0001D158"
+    },
+    {
+     "register_name": "dmamm2s1stabdque",
+     "register_address": "0x0001D15C"
+    },
+    {
+     "register_name": "dmas2mmsta",
+     "register_address": "0x0001D160"
+    },
+    {
+     "register_name": "dmamm2ssta",
+     "register_address": "0x0001D164"
+    },
+    {
+     "register_name": "nocintmetonocsou2",
+     "register_address": "0x0001E008"
+    },
+    {
+     "register_name": "nocintmetonocsou3",
+     "register_address": "0x0001E00C"
+    },
+    {
+     "register_name": "nocintmetonocsou4",
+     "register_address": "0x0001E010"
+    },
+    {
+     "register_name": "nocintmetonocsou5",
+     "register_address": "0x0001E014"
+    },
+    {
+     "register_name": "meaxicfg",
+     "register_address": "0x0001E020"
+    },
+    {
+     "register_name": "muxcfg",
+     "register_address": "0x0001F000"
+    },
+    {
+     "register_name": "demcfg",
+     "register_address": "0x0001F004"
+    }
+   ]
+  },
+  {
+   "module_name": "aie_pl_module",
+   "register_count": 243,
+   "registers": [
+    {
+     "register_name": "perctr0",
+     "register_address": "0x00031000"
+    },
+    {
+     "register_name": "perctr1",
+     "register_address": "0x00031008"
+    },
+    {
+     "register_name": "percou0",
+     "register_address": "0x00031020"
+    },
+    {
+     "register_name": "percou1",
+     "register_address": "0x00031024"
+    },
+    {
+     "register_name": "percou0evtval",
+     "register_address": "0x00031080"
+    },
+    {
+     "register_name": "percou1evtval",
+     "register_address": "0x00031084"
+    },
+    {
+     "register_name": "plintupscfg",
+     "register_address": "0x00033000"
+    },
+    {
+     "register_name": "plintdowcfg",
+     "register_address": "0x00033004"
+    },
+    {
+     "register_name": "plintdowena",
+     "register_address": "0x00033008"
+    },
+    {
+     "register_name": "plintdowbypass",
+     "register_address": "0x0003300C"
+    },
+    {
+     "register_name": "timctrl",
+     "register_address": "0x00034000"
+    },
+    {
+     "register_name": "evtgen",
+     "register_address": "0x00034008"
+    },
+    {
+     "register_name": "evtbrdcast0a",
+     "register_address": "0x00034010"
+    },
+    {
+     "register_name": "evtbrdcast1a",
+     "register_address": "0x00034014"
+    },
+    {
+     "register_name": "evtbrdcast2a",
+     "register_address": "0x00034018"
+    },
+    {
+     "register_name": "evtbrdcast3a",
+     "register_address": "0x0003401C"
+    },
+    {
+     "register_name": "evtbrdcast4a",
+     "register_address": "0x00034020"
+    },
+    {
+     "register_name": "evtbrdcast5a",
+     "register_address": "0x00034024"
+    },
+    {
+     "register_name": "evtbrdcast6a",
+     "register_address": "0x00034028"
+    },
+    {
+     "register_name": "evtbrdcast7a",
+     "register_address": "0x0003402C"
+    },
+    {
+     "register_name": "evtbrdcast8a",
+     "register_address": "0x00034030"
+    },
+    {
+     "register_name": "evtbrdcast9a",
+     "register_address": "0x00034034"
+    },
+    {
+     "register_name": "evtbrdcast10a",
+     "register_address": "0x00034038"
+    },
+    {
+     "register_name": "evtbrdcast11a",
+     "register_address": "0x0003403C"
+    },
+    {
+     "register_name": "evtbrdcast12a",
+     "register_address": "0x00034040"
+    },
+    {
+     "register_name": "evtbrdcast13a",
+     "register_address": "0x00034044"
+    },
+    {
+     "register_name": "evtbrdcast14a",
+     "register_address": "0x00034048"
+    },
+    {
+     "register_name": "evtbrdcast15a",
+     "register_address": "0x0003404C"
+    },
+    {
+     "register_name": "evtbrdcastablksouset",
+     "register_address": "0x00034050"
+    },
+    {
+     "register_name": "evtbrdcastablksouclr",
+     "register_address": "0x00034054"
+    },
+    {
+     "register_name": "evtbrdcastablksouval",
+     "register_address": "0x00034058"
+    },
+    {
+     "register_name": "evtbrdcastablkwesset",
+     "register_address": "0x00034060"
+    },
+    {
+     "register_name": "evtbrdcastablkwesclr",
+     "register_address": "0x00034064"
+    },
+    {
+     "register_name": "evtbrdcastablkwesval",
+     "register_address": "0x00034068"
+    },
+    {
+     "register_name": "evtbrdcastablknorset",
+     "register_address": "0x00034070"
+    },
+    {
+     "register_name": "evtbrdcastablknorclr",
+     "register_address": "0x00034074"
+    },
+    {
+     "register_name": "evtbrdcastablknorval",
+     "register_address": "0x00034078"
+    },
+    {
+     "register_name": "evtbrdcastablkeasset",
+     "register_address": "0x00034080"
+    },
+    {
+     "register_name": "evtbrdcastablkeasclr",
+     "register_address": "0x00034084"
+    },
+    {
+     "register_name": "evtbrdcastablkeasval",
+     "register_address": "0x00034088"
+    },
+    {
+     "register_name": "evtbrdcastbblksouset",
+     "register_address": "0x00034090"
+    },
+    {
+     "register_name": "evtbrdcastbblksouclr",
+     "register_address": "0x00034094"
+    },
+    {
+     "register_name": "evtbrdcastbblksouval",
+     "register_address": "0x00034098"
+    },
+    {
+     "register_name": "evtbrdcastbblkwesset",
+     "register_address": "0x000340A0"
+    },
+    {
+     "register_name": "evtbrdcastbblkwesclr",
+     "register_address": "0x000340A4"
+    },
+    {
+     "register_name": "evtbrdcastbblkwesval",
+     "register_address": "0x000340A8"
+    },
+    {
+     "register_name": "evtbrdcastbblknorset",
+     "register_address": "0x000340B0"
+    },
+    {
+     "register_name": "evtbrdcastbblknorclr",
+     "register_address": "0x000340B4"
+    },
+    {
+     "register_name": "evtbrdcastbblknorval",
+     "register_address": "0x000340B8"
+    },
+    {
+     "register_name": "evtbrdcastbblkeasset",
+     "register_address": "0x000340C0"
+    },
+    {
+     "register_name": "evtbrdcastbblkeasclr",
+     "register_address": "0x000340C4"
+    },
+    {
+     "register_name": "evtbrdcastbblkeasval",
+     "register_address": "0x000340C8"
+    },
+    {
+     "register_name": "tractrl0",
+     "register_address": "0x000340D0"
+    },
+    {
+     "register_name": "tractrl1",
+     "register_address": "0x000340D4"
+    },
+    {
+     "register_name": "trasta",
+     "register_address": "0x000340D8"
+    },
+    {
+     "register_name": "traevt0",
+     "register_address": "0x000340E0"
+    },
+    {
+     "register_name": "traevt1",
+     "register_address": "0x000340E4"
+    },
+    {
+     "register_name": "timtrievtlowval",
+     "register_address": "0x000340F0"
+    },
+    {
+     "register_name": "timtrievthigval",
+     "register_address": "0x000340F4"
+    },
+    {
+     "register_name": "timlow",
+     "register_address": "0x000340F8"
+    },
+    {
+     "register_name": "timhig",
+     "register_address": "0x000340FC"
+    },
+    {
+     "register_name": "evtsta0",
+     "register_address": "0x00034200"
+    },
+    {
+     "register_name": "evtsta1",
+     "register_address": "0x00034204"
+    },
+    {
+     "register_name": "evtsta2",
+     "register_address": "0x00034208"
+    },
+    {
+     "register_name": "evtsta3",
+     "register_address": "0x0003420C"
+    },
+    {
+     "register_name": "comevtinp",
+     "register_address": "0x00034400"
+    },
+    {
+     "register_name": "comevtctrl",
+     "register_address": "0x00034404"
+    },
+    {
+     "register_name": "evtgrp0ena",
+     "register_address": "0x00034500"
+    },
+    {
+     "register_name": "evtgrpdmaactena",
+     "register_address": "0x00034504"
+    },
+    {
+     "register_name": "evtgrplockena",
+     "register_address": "0x00034508"
+    },
+    {
+     "register_name": "evtgrperrena",
+     "register_address": "0x0003450C"
+    },
+    {
+     "register_name": "evtgrpstrswiena",
+     "register_address": "0x00034510"
+    },
+    {
+     "register_name": "evtgrpbrdcastaena",
+     "register_address": "0x00034514"
+    },
+    {
+     "register_name": "evtgrpusrena",
+     "register_address": "0x00034518"
+    },
+    {
+     "register_name": "intcon1stlevmska",
+     "register_address": "0x00035000"
+    },
+    {
+     "register_name": "intcon1stlevenaa",
+     "register_address": "0x00035004"
+    },
+    {
+     "register_name": "intcon1stlevdisa",
+     "register_address": "0x00035008"
+    },
+    {
+     "register_name": "intcon1stlevstaa",
+     "register_address": "0x0003500C"
+    },
+    {
+     "register_name": "intcon1stlevirqnoa",
+     "register_address": "0x00035010"
+    },
+    {
+     "register_name": "intcon1stlevirqevta",
+     "register_address": "0x00035014"
+    },
+    {
+     "register_name": "intcon1stlevblknorinaset",
+     "register_address": "0x00035018"
+    },
+    {
+     "register_name": "intcon1stlevblknorinaclr",
+     "register_address": "0x0003501C"
+    },
+    {
+     "register_name": "intcon1stlevblknorinaval",
+     "register_address": "0x00035020"
+    },
+    {
+     "register_name": "intcon1stlevmskb",
+     "register_address": "0x00035030"
+    },
+    {
+     "register_name": "intcon1stlevenab",
+     "register_address": "0x00035034"
+    },
+    {
+     "register_name": "intcon1stlevdisb",
+     "register_address": "0x00035038"
+    },
+    {
+     "register_name": "intcon1stlevstab",
+     "register_address": "0x0003503C"
+    },
+    {
+     "register_name": "intcon1stlevirqnob",
+     "register_address": "0x00035040"
+    },
+    {
+     "register_name": "intcon1stlevirqevtb",
+     "register_address": "0x00035044"
+    },
+    {
+     "register_name": "intcon1stlevblknorinbset",
+     "register_address": "0x00035048"
+    },
+    {
+     "register_name": "intcon1stlevblknorinbclr",
+     "register_address": "0x0003504C"
+    },
+    {
+     "register_name": "intcon1stlevblknorinbval",
+     "register_address": "0x00035050"
+    },
+    {
+     "register_name": "tilctrl",
+     "register_address": "0x00036030"
+    },
+    {
+     "register_name": "ctrlpkthansta",
+     "register_address": "0x00036034"
+    },
+    {
+     "register_name": "tilcloctrl",
+     "register_address": "0x00036040"
+    },
+    {
+     "register_name": "csstri",
+     "register_address": "0x00036044"
+    },
+    {
+     "register_name": "aietilcolrst",
+     "register_address": "0x00036048"
+    },
+    {
+     "register_name": "aieshirstena",
+     "register_address": "0x0003604C"
+    },
+    {
+     "register_name": "strswimstrcfgtilctr",
+     "register_address": "0x0003F000"
+    },
+    {
+     "register_name": "strswimstrcfgfif0",
+     "register_address": "0x0003F004"
+    },
+    {
+     "register_name": "strswimstrcfgfif1",
+     "register_address": "0x0003F008"
+    },
+    {
+     "register_name": "strswimstrcfgsou0",
+     "register_address": "0x0003F00C"
+    },
+    {
+     "register_name": "strswimstrcfgsou1",
+     "register_address": "0x0003F010"
+    },
+    {
+     "register_name": "strswimstrcfgsou2",
+     "register_address": "0x0003F014"
+    },
+    {
+     "register_name": "strswimstrcfgsou3",
+     "register_address": "0x0003F018"
+    },
+    {
+     "register_name": "strswimstrcfgsou4",
+     "register_address": "0x0003F01C"
+    },
+    {
+     "register_name": "strswimstrcfgsou5",
+     "register_address": "0x0003F020"
+    },
+    {
+     "register_name": "strswimstrcfgwes0",
+     "register_address": "0x0003F024"
+    },
+    {
+     "register_name": "strswimstrcfgwes1",
+     "register_address": "0x0003F028"
+    },
+    {
+     "register_name": "strswimstrcfgwes2",
+     "register_address": "0x0003F02C"
+    },
+    {
+     "register_name": "strswimstrcfgwes3",
+     "register_address": "0x0003F030"
+    },
+    {
+     "register_name": "strswimstrcfgnor0",
+     "register_address": "0x0003F034"
+    },
+    {
+     "register_name": "strswimstrcfgnor1",
+     "register_address": "0x0003F038"
+    },
+    {
+     "register_name": "strswimstrcfgnor2",
+     "register_address": "0x0003F03C"
+    },
+    {
+     "register_name": "strswimstrcfgnor3",
+     "register_address": "0x0003F040"
+    },
+    {
+     "register_name": "strswimstrcfgnor4",
+     "register_address": "0x0003F044"
+    },
+    {
+     "register_name": "strswimstrcfgnor5",
+     "register_address": "0x0003F048"
+    },
+    {
+     "register_name": "strswimstrcfgeas0",
+     "register_address": "0x0003F04C"
+    },
+    {
+     "register_name": "strswimstrcfgeas1",
+     "register_address": "0x0003F050"
+    },
+    {
+     "register_name": "strswimstrcfgeas2",
+     "register_address": "0x0003F054"
+    },
+    {
+     "register_name": "strswimstrcfgeas3",
+     "register_address": "0x0003F058"
+    },
+    {
+     "register_name": "strswislvtilctrcfg",
+     "register_address": "0x0003F100"
+    },
+    {
+     "register_name": "strswislvfif0cfg",
+     "register_address": "0x0003F104"
+    },
+    {
+     "register_name": "strswislvfif1cfg",
+     "register_address": "0x0003F108"
+    },
+    {
+     "register_name": "strswislvsou0cfg",
+     "register_address": "0x0003F10C"
+    },
+    {
+     "register_name": "strswislvsou1cfg",
+     "register_address": "0x0003F110"
+    },
+    {
+     "register_name": "strswislvsou2cfg",
+     "register_address": "0x0003F114"
+    },
+    {
+     "register_name": "strswislvsou3cfg",
+     "register_address": "0x0003F118"
+    },
+    {
+     "register_name": "strswislvsou4cfg",
+     "register_address": "0x0003F11C"
+    },
+    {
+     "register_name": "strswislvsou5cfg",
+     "register_address": "0x0003F120"
+    },
+    {
+     "register_name": "strswislvsou6cfg",
+     "register_address": "0x0003F124"
+    },
+    {
+     "register_name": "strswislvsou7cfg",
+     "register_address": "0x0003F128"
+    },
+    {
+     "register_name": "strswislvwes0cfg",
+     "register_address": "0x0003F12C"
+    },
+    {
+     "register_name": "strswislvwes1cfg",
+     "register_address": "0x0003F130"
+    },
+    {
+     "register_name": "strswislvwes2cfg",
+     "register_address": "0x0003F134"
+    },
+    {
+     "register_name": "strswislvwes3cfg",
+     "register_address": "0x0003F138"
+    },
+    {
+     "register_name": "strswislvnor0cfg",
+     "register_address": "0x0003F13C"
+    },
+    {
+     "register_name": "strswislvnor1cfg",
+     "register_address": "0x0003F140"
+    },
+    {
+     "register_name": "strswislvnor2cfg",
+     "register_address": "0x0003F144"
+    },
+    {
+     "register_name": "strswislvnor3cfg",
+     "register_address": "0x0003F148"
+    },
+    {
+     "register_name": "strswislveas0cfg",
+     "register_address": "0x0003F14C"
+    },
+    {
+     "register_name": "strswislveas1cfg",
+     "register_address": "0x0003F150"
+    },
+    {
+     "register_name": "strswislveas2cfg",
+     "register_address": "0x0003F154"
+    },
+    {
+     "register_name": "strswislveas3cfg",
+     "register_address": "0x0003F158"
+    },
+    {
+     "register_name": "strswislvtracfg",
+     "register_address": "0x0003F15C"
+    },
+    {
+     "register_name": "strswislvtilctrslo0",
+     "register_address": "0x0003F200"
+    },
+    {
+     "register_name": "strswislvtilctrslo1",
+     "register_address": "0x0003F204"
+    },
+    {
+     "register_name": "strswislvtilctrslo2",
+     "register_address": "0x0003F208"
+    },
+    {
+     "register_name": "strswislvtilctrslo3",
+     "register_address": "0x0003F20C"
+    },
+    {
+     "register_name": "strswislvfif0slo0",
+     "register_address": "0x0003F210"
+    },
+    {
+     "register_name": "strswislvfif0slo1",
+     "register_address": "0x0003F214"
+    },
+    {
+     "register_name": "strswislvfif0slo2",
+     "register_address": "0x0003F218"
+    },
+    {
+     "register_name": "strswislvfif0slo3",
+     "register_address": "0x0003F21C"
+    },
+    {
+     "register_name": "strswislvfif1slo0",
+     "register_address": "0x0003F220"
+    },
+    {
+     "register_name": "strswislvfif1slo1",
+     "register_address": "0x0003F224"
+    },
+    {
+     "register_name": "strswislvfif1slo2",
+     "register_address": "0x0003F228"
+    },
+    {
+     "register_name": "strswislvfif1slo3",
+     "register_address": "0x0003F22C"
+    },
+    {
+     "register_name": "strswislvsou0slo0",
+     "register_address": "0x0003F230"
+    },
+    {
+     "register_name": "strswislvsou0slo1",
+     "register_address": "0x0003F234"
+    },
+    {
+     "register_name": "strswislvsou0slo2",
+     "register_address": "0x0003F238"
+    },
+    {
+     "register_name": "strswislvsou0slo3",
+     "register_address": "0x0003F23C"
+    },
+    {
+     "register_name": "strswislvsou1slo0",
+     "register_address": "0x0003F240"
+    },
+    {
+     "register_name": "strswislvsou1slo1",
+     "register_address": "0x0003F244"
+    },
+    {
+     "register_name": "strswislvsou1slo2",
+     "register_address": "0x0003F248"
+    },
+    {
+     "register_name": "strswislvsou1slo3",
+     "register_address": "0x0003F24C"
+    },
+    {
+     "register_name": "strswislvsou2slo0",
+     "register_address": "0x0003F250"
+    },
+    {
+     "register_name": "strswislvsou2slo1",
+     "register_address": "0x0003F254"
+    },
+    {
+     "register_name": "strswislvsou2slo2",
+     "register_address": "0x0003F258"
+    },
+    {
+     "register_name": "strswislvsou2slo3",
+     "register_address": "0x0003F25C"
+    },
+    {
+     "register_name": "strswislvsou3slo0",
+     "register_address": "0x0003F260"
+    },
+    {
+     "register_name": "strswislvsou3slo1",
+     "register_address": "0x0003F264"
+    },
+    {
+     "register_name": "strswislvsou3slo2",
+     "register_address": "0x0003F268"
+    },
+    {
+     "register_name": "strswislvsou3slo3",
+     "register_address": "0x0003F26C"
+    },
+    {
+     "register_name": "strswislvsou4slo0",
+     "register_address": "0x0003F270"
+    },
+    {
+     "register_name": "strswislvsou4slo1",
+     "register_address": "0x0003F274"
+    },
+    {
+     "register_name": "strswislvsou4slo2",
+     "register_address": "0x0003F278"
+    },
+    {
+     "register_name": "strswislvsou4slo3",
+     "register_address": "0x0003F27C"
+    },
+    {
+     "register_name": "strswislvsou5slo0",
+     "register_address": "0x0003F280"
+    },
+    {
+     "register_name": "strswislvsou5slo1",
+     "register_address": "0x0003F284"
+    },
+    {
+     "register_name": "strswislvsou5slo2",
+     "register_address": "0x0003F288"
+    },
+    {
+     "register_name": "strswislvsou5slo3",
+     "register_address": "0x0003F28C"
+    },
+    {
+     "register_name": "strswislvsou6slo0",
+     "register_address": "0x0003F290"
+    },
+    {
+     "register_name": "strswislvsou6slo1",
+     "register_address": "0x0003F294"
+    },
+    {
+     "register_name": "strswislvsou6slo2",
+     "register_address": "0x0003F298"
+    },
+    {
+     "register_name": "strswislvsou6slo3",
+     "register_address": "0x0003F29C"
+    },
+    {
+     "register_name": "strswislvsou7slo0",
+     "register_address": "0x0003F2A0"
+    },
+    {
+     "register_name": "strswislvsou7slo1",
+     "register_address": "0x0003F2A4"
+    },
+    {
+     "register_name": "strswislvsou7slo2",
+     "register_address": "0x0003F2A8"
+    },
+    {
+     "register_name": "strswislvsou7slo3",
+     "register_address": "0x0003F2AC"
+    },
+    {
+     "register_name": "strswislvwes0slo0",
+     "register_address": "0x0003F2B0"
+    },
+    {
+     "register_name": "strswislvwes0slo1",
+     "register_address": "0x0003F2B4"
+    },
+    {
+     "register_name": "strswislvwes0slo2",
+     "register_address": "0x0003F2B8"
+    },
+    {
+     "register_name": "strswislvwes0slo3",
+     "register_address": "0x0003F2BC"
+    },
+    {
+     "register_name": "strswislvwes1slo0",
+     "register_address": "0x0003F2C0"
+    },
+    {
+     "register_name": "strswislvwes1slo1",
+     "register_address": "0x0003F2C4"
+    },
+    {
+     "register_name": "strswislvwes1slo2",
+     "register_address": "0x0003F2C8"
+    },
+    {
+     "register_name": "strswislvwes1slo3",
+     "register_address": "0x0003F2CC"
+    },
+    {
+     "register_name": "strswislvwes2slo0",
+     "register_address": "0x0003F2D0"
+    },
+    {
+     "register_name": "strswislvwes2slo1",
+     "register_address": "0x0003F2D4"
+    },
+    {
+     "register_name": "strswislvwes2slo2",
+     "register_address": "0x0003F2D8"
+    },
+    {
+     "register_name": "strswislvwes2slo3",
+     "register_address": "0x0003F2DC"
+    },
+    {
+     "register_name": "strswislvwes3slo0",
+     "register_address": "0x0003F2E0"
+    },
+    {
+     "register_name": "strswislvwes3slo1",
+     "register_address": "0x0003F2E4"
+    },
+    {
+     "register_name": "strswislvwes3slo2",
+     "register_address": "0x0003F2E8"
+    },
+    {
+     "register_name": "strswislvwes3slo3",
+     "register_address": "0x0003F2EC"
+    },
+    {
+     "register_name": "strswislvnor0slo0",
+     "register_address": "0x0003F2F0"
+    },
+    {
+     "register_name": "strswislvnor0slo1",
+     "register_address": "0x0003F2F4"
+    },
+    {
+     "register_name": "strswislvnor0slo2",
+     "register_address": "0x0003F2F8"
+    },
+    {
+     "register_name": "strswislvnor0slo3",
+     "register_address": "0x0003F2FC"
+    },
+    {
+     "register_name": "strswislvnor1slo0",
+     "register_address": "0x0003F300"
+    },
+    {
+     "register_name": "strswislvnor1slo1",
+     "register_address": "0x0003F304"
+    },
+    {
+     "register_name": "strswislvnor1slo2",
+     "register_address": "0x0003F308"
+    },
+    {
+     "register_name": "strswislvnor1slo3",
+     "register_address": "0x0003F30C"
+    },
+    {
+     "register_name": "strswislvnor2slo0",
+     "register_address": "0x0003F310"
+    },
+    {
+     "register_name": "strswislvnor2slo1",
+     "register_address": "0x0003F314"
+    },
+    {
+     "register_name": "strswislvnor2slo2",
+     "register_address": "0x0003F318"
+    },
+    {
+     "register_name": "strswislvnor2slo3",
+     "register_address": "0x0003F31C"
+    },
+    {
+     "register_name": "strswislvnor3slo0",
+     "register_address": "0x0003F320"
+    },
+    {
+     "register_name": "strswislvnor3slo1",
+     "register_address": "0x0003F324"
+    },
+    {
+     "register_name": "strswislvnor3slo2",
+     "register_address": "0x0003F328"
+    },
+    {
+     "register_name": "strswislvnor3slo3",
+     "register_address": "0x0003F32C"
+    },
+    {
+     "register_name": "strswislveas0slo0",
+     "register_address": "0x0003F330"
+    },
+    {
+     "register_name": "strswislveas0slo1",
+     "register_address": "0x0003F334"
+    },
+    {
+     "register_name": "strswislveas0slo2",
+     "register_address": "0x0003F338"
+    },
+    {
+     "register_name": "strswislveas0slo3",
+     "register_address": "0x0003F33C"
+    },
+    {
+     "register_name": "strswislveas1slo0",
+     "register_address": "0x0003F340"
+    },
+    {
+     "register_name": "strswislveas1slo1",
+     "register_address": "0x0003F344"
+    },
+    {
+     "register_name": "strswislveas1slo2",
+     "register_address": "0x0003F348"
+    },
+    {
+     "register_name": "strswislveas1slo3",
+     "register_address": "0x0003F34C"
+    },
+    {
+     "register_name": "strswislveas2slo0",
+     "register_address": "0x0003F350"
+    },
+    {
+     "register_name": "strswislveas2slo1",
+     "register_address": "0x0003F354"
+    },
+    {
+     "register_name": "strswislveas2slo2",
+     "register_address": "0x0003F358"
+    },
+    {
+     "register_name": "strswislveas2slo3",
+     "register_address": "0x0003F35C"
+    },
+    {
+     "register_name": "strswislveas3slo0",
+     "register_address": "0x0003F360"
+    },
+    {
+     "register_name": "strswislveas3slo1",
+     "register_address": "0x0003F364"
+    },
+    {
+     "register_name": "strswislveas3slo2",
+     "register_address": "0x0003F368"
+    },
+    {
+     "register_name": "strswislveas3slo3",
+     "register_address": "0x0003F36C"
+    },
+    {
+     "register_name": "strswislvtraslo0",
+     "register_address": "0x0003F370"
+    },
+    {
+     "register_name": "strswislvtraslo1",
+     "register_address": "0x0003F374"
+    },
+    {
+     "register_name": "strswislvtraslo2",
+     "register_address": "0x0003F378"
+    },
+    {
+     "register_name": "strswislvtraslo3",
+     "register_address": "0x0003F37C"
+    },
+    {
+     "register_name": "strswievtportsel0",
+     "register_address": "0x0003FF00"
+    },
+    {
+     "register_name": "strswievtportsel1",
+     "register_address": "0x0003FF04"
+    }
+   ]
+  }
+ ]
+}

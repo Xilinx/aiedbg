@@ -1,0 +1,17 @@
+aiedbg — AMD AI Engine debugging tools
+Copyright 2025-2026 Advanced Micro Devices, Inc.
+SPDX-License-Identifier: Apache-2.0
+
+This product is licensed under the Apache License, Version 2.0.
+See LICENSE for the full license text.
+
+This repository includes debugger code developed in the AIEHLC project.
+The Apache-2.0 license and AMD copyright-header convention follow AIEHLC.
+See docs/upstream-sync.md for the imported source revision.
+
+The AIE and AIE-ML register address tables under src/aiedbg/device/data/aie/
+and src/aiedbg/device/data/aieml/ are derived from MIT-licensed aie-rt headers.
+Copyright (C) 2019-2020 Xilinx, Inc.
+Copyright 2023 Advanced Micro Devices.
+Their MIT terms and attribution are retained in the adjacent .license files
+and src/aiedbg/device/data/aie-rt-LICENSE.txt.
