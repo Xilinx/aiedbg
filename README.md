@@ -7,10 +7,6 @@ SPDX-License-Identifier: Apache-2.0
 
 Python tooling for AMD AIE hardware debugging on Versal platforms. Uses a TCP debug server on the board and the `aiedbg` CLI for inspecting tiles, cores, and registers.
 
-This standalone repository tracks the debugger package developed in AIEHLC's
-`tool/aiegdb/` directory. The repository is
-[bkirinci-amd/aiedbg](https://github.com/bkirinci-amd/aiedbg).
-
 ## Install
 
 From this repository root:
